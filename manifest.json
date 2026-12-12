@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "contentVersion": 1,
+  "imageVersion": 1,
+  "updatedAt": "2026-12-12T00:00:00Z",
+  "files": {
+    "config": { "path": "config/app_config.json", "version": 1, "sha256": "" },
+    "restaurant": { "path": "data/restaurant.json", "version": 1, "sha256": "" },
+    "categories": { "path": "data/categories.json", "version": 1, "sha256": "" },
+    "products": { "path": "data/products.json", "version": 1, "sha256": "" },
+    "offers": { "path": "data/offers.json", "version": 1, "sha256": "" }
+  }
+}

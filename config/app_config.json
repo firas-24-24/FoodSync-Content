@@ -1,0 +1,11 @@
+{
+  "config": {
+    "announcement": "",
+    "announcementEnabled": false,
+    "defaultBreakfast": "08:00",
+    "defaultLunch": "13:00",
+    "defaultDinner": "20:00",
+    "contentRepoUrl": "https://raw.githubusercontent.com/FoodSync-Content/main",
+    "minAppVersion": 0
+  }
+}

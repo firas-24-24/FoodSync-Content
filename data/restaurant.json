@@ -1,0 +1,32 @@
+{
+  "restaurant": {
+    "id": "main",
+    "name": "",
+    "tagline": "",
+    "welcome": "",
+    "logo": "",
+    "cover": "",
+    "phone": "",
+    "address": "",
+    "description": "",
+    "latitude": 0.0,
+    "longitude": 0.0,
+    "locationNote": "",
+    "hours": [
+      { "day": "السبت", "open": "09:00", "close": "23:00", "closed": false },
+      { "day": "الأحد", "open": "09:00", "close": "23:00", "closed": false },
+      { "day": "الاثنين", "open": "09:00", "close": "23:00", "closed": false },
+      { "day": "الثلاثاء", "open": "09:00", "close": "23:00", "closed": false },
+      { "day": "الأربعاء", "open": "09:00", "close": "23:00", "closed": false },
+      { "day": "الخميس", "open": "09:00", "close": "23:00", "closed": false },
+      { "day": "الجمعة", "open": "00:00", "close": "00:00", "closed": true }
+    ],
+    "social": {
+      "website": "",
+      "instagram": "",
+      "facebook": "",
+      "whatsapp": "",
+      "tiktok": ""
+    }
+  }
+}
