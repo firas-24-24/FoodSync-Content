@@ -1,32 +1,32 @@
 {
   "schema": 1,
-  "contentVersion": 7,
+  "contentVersion": 8,
   "imageVersion": 1,
-  "updatedAt": "2026-12-13T14:12:46Z",
+  "updatedAt": "2026-12-13T14:13:12Z",
   "files": {
     "config": {
       "path": "config\/app_config.json",
-      "version": 7,
+      "version": 8,
       "sha256": "2510217a9683c052b29a6d1abaa4f30faeb09c6649b852f7b027c680213b20df"
     },
     "restaurant": {
       "path": "data\/restaurant.json",
-      "version": 7,
+      "version": 8,
       "sha256": "b896d0cce6da7d24eee8e966cf946663de14f181912e65a0fb67997eb111e1b3"
     },
     "categories": {
       "path": "data\/categories.json",
-      "version": 7,
+      "version": 8,
       "sha256": "e0ab24f50c8a372e295a283ba4cab449dd247bd4642fded42325ddca349bdab1"
     },
     "products": {
       "path": "data\/products.json",
-      "version": 7,
+      "version": 8,
       "sha256": "86d8b086af0fc30d06856e218fcfdb6b803f91b45f50b1b753d8deac627fc054"
     },
     "offers": {
       "path": "data\/offers.json",
-      "version": 7,
+      "version": 8,
       "sha256": "8acca811dd3b09305760bae81d90cc79ffc5f4592c605d5d3d56e0d8b9363520"
     }
   }
