@@ -1,11 +1,1 @@
-{
-  "config": {
-    "announcement": "",
-    "announcementEnabled": false,
-    "defaultBreakfast": "08:00",
-    "defaultLunch": "13:00",
-    "defaultDinner": "20:00",
-    "contentRepoUrl": "https://raw.githubusercontent.com/FoodSync-Content/main",
-    "minAppVersion": 0
-  }
-}
+{"config":{"announcement":"","announcementEnabled":false,"defaultBreakfast":"08:00","defaultLunch":"13:00","defaultDinner":"20:00","contentRepoUrl":"https:\/\/raw.githubusercontent.com\/firas-24-24\/FoodSync-Content\/main","minAppVersion":0}}
